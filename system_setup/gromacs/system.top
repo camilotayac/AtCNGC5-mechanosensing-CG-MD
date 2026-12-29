@@ -1,0 +1,22 @@
+#include "toppar/martini_v2.2.itp"
+#include "toppar/martini_v2.0_lipids_all_201506.itp"
+#include "toppar/martini_v2.0_ions.itp"
+#include "PROA_P.itp"
+#include "PROB_P.itp"
+#include "PROC_P.itp"
+#include "PROD_P.itp"
+
+[ system ]
+; name
+Martini system
+
+[ molecules ]
+; name        number
+PROA_P 1
+PROB_P 1
+PROC_P 1
+PROD_P 1
+POPC 1044
+W 38978
+NA 445
+CL 457

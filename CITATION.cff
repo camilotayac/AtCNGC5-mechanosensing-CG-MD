@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these simulation inputs, analysis notebooks, or processed datasets, please cite this repository and the associated Zenodo trajectory deposit."
+title: "Coarse-Grained Molecular Dynamics of Arabidopsis thaliana CNGC5 in a POPC Bilayer Under Lateral Membrane Tension"
+type: software
+version: 1.0.0
+date-released: "2026-12-29"
+license: MIT
+authors:
+  - family-names: "Tayac"
+    given-names: "Camilo"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  # Add your ORCID before publishing
+keywords:
+  - AtCNGC5
+  - cyclic nucleotide-gated channel
+  - mechanosensing
+  - coarse-grained molecular dynamics
+  - Martini 2.2
+  - GROMACS
+  - POPC membrane tension
+  - lipid-protein interactions
+repository-code: "https://github.com/camilotayac/AtCNGC5-mechanosensing-CG-MD"
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "Curated GROMACS coarse-grained MD trajectories on Zenodo"

@@ -1,0 +1,30 @@
+# Large MD trajectories and binary GROMACS outputs (hosted on Zenodo/OSF)
+*.xtc
+*.trr
+*.tpr
+*.edr
+*.cpt
+*.tng
+*.dcd
+
+# GROMACS backup and temporary files
+\#*#
+*~
+*.log
+mdout.mdp
+*.lock
+
+# Local environments & caches
+.pixi/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Archived Zenodo bundles
+zenodo/archives/
+*.tar.gz
+*.tgz

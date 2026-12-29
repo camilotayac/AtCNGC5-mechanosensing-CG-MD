@@ -1,0 +1,10 @@
+[workspace]
+channels = ['conda-forge']
+name = "atcngc5-cg-md"
+platforms = ['linux-64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+mamba = ">=2.10.0,<3"

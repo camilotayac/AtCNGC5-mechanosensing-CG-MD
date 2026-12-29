@@ -1,0 +1,23 @@
+name: atcngc5-cg-md
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - scipy>=1.11
+  - pandas>=2.1
+  - matplotlib>=3.8
+  - seaborn>=0.13
+  - statsmodels>=0.14
+  - mdanalysis>=2.7
+  - lipyphilic>=0.11
+  - scikit-learn>=1.4
+  - jupyterlab>=4.0
+  - pip
+  - pip:
+      - py3Dmol
+      - requests
+# Note: GROMACS (GPU/CPU) can be installed via pixi (environment/pixi.toml) or conda-forge (`gromacs`).
+# For pore-radius backmapping & HOLE2 analysis (Section 6 of notebook 04), see the dedicated
+# `env_poro` installer cell inside `notebooks/04_analysis_and_statistics.ipynb` (cg2all + hole2).

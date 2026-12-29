@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "title": "Coarse-Grained Molecular Dynamics Trajectories of Arabidopsis thaliana CNGC5 in a POPC Bilayer Under Lateral Membrane Tension",
+    "upload_type": "dataset",
+    "description": "Curated GROMACS coarse-grained (Martini 2.2) molecular dynamics trajectories, run-input files (.tpr), final structures (.gro), energies (.edr), logs (.log), and checkpoints (.cpt) of the homotetrameric Arabidopsis thaliana cyclic nucleotide-gated channel 5 (AtCNGC5, PDB: 9J35) embedded in a POPC bilayer under four lateral surface-tension regimes (0.0, 2.5, 10.0, and 30.0 mN/m; 3 independent replicates per condition, 12 production runs total, plus 6-stage equilibration). Obsolete trajectory fragments and backup files were removed prior to archival. Code, topologies, MDP protocols, English-translated analysis notebooks, processed CSV observables, and manuscript figures are hosted in the companion GitHub repository.",
+    "creators": [
+      {
+        "name": "Tayac, Camilo",
+        "affiliation": "Replace with your institutional affiliation"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "AtCNGC5",
+      "Arabidopsis thaliana",
+      "cyclic nucleotide-gated channel",
+      "mechanosensing",
+      "membrane tension",
+      "coarse-grained molecular dynamics",
+      "Martini 2.2",
+      "GROMACS",
+      "POPC bilayer"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/camilotayac/AtCNGC5-mechanosensing-CG-MD",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0.0",
+    "language": "eng"
+  }
+}

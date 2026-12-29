@@ -1,0 +1,13 @@
+condition_id,surface_tension_mN_m,replicate,ref_p_lateral_bar_nm,ref_p_normal_bar,ld_seed,mdp_file,duration_ns,force_field,temperature_K,barostat
+V_0_0,0.0,1,1,1.0,1837465,step7_t0_rep1.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_0_0,0.0,2,1,1.0,90214,step7_t0_rep2.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_0_0,0.0,3,1,1.0,7733120,step7_t0_rep3.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_2_5,2.5,1,50,1.0,2947381,step7_t2p5_rep1.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_2_5,2.5,2,50,1.0,8120976,step7_t2p5_rep2.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_2_5,2.5,3,50,1.0,552718,step7_t2p5_rep3.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_10_0,10.0,1,200,1.0,4869215,step7_t10_rep1.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_10_0,10.0,2,200,1.0,205761,step7_t10_rep2.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_10_0,10.0,3,200,1.0,9286430,step7_t10_rep3.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_30_0,30.0,1,600,1.0,6194827,step7_t30_rep1.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_30_0,30.0,2,600,1.0,1482903,step7_t30_rep2.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
+V_30_0,30.0,3,600,1.0,8531742,step7_t30_rep3.mdp,1000,Martini 2.2,303.15,C-rescale (surface-tension)
