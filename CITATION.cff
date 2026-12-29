@@ -19,7 +19,7 @@ keywords:
   - POPC membrane tension
   - lipid-protein interactions
 repository-code: "https://github.com/camilotayac/AtCNGC5-mechanosensing-CG-MD"
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-#     description: "Curated GROMACS coarse-grained MD trajectories on Zenodo"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25756842"
+    description: "Curated GROMACS coarse-grained MD trajectories on Zenodo"

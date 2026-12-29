@@ -22,4 +22,4 @@ Raw GROMACS trajectory and run-input files (`.xtc`, `.tpr`, `.gro`, `.edr`, `.lo
 | `production_V_30_0_mN_m.tar.gz` | Production MD at 30.0 mN/m (`rep_1`, `rep_2`, `rep_3`) | 319 | 6.63 GB |
 | **Total** | **All curated equilibration + 12 production runs** | **1,296** | **26.75 GB** |
 
-> **DOI placeholder**: Once uploaded to Zenodo/OSF, replace `10.5281/zenodo.XXXXXXX` in `README.md`, `CITATION.cff`, and `DATA_AVAILABILITY.md` with the minted DOI.
+> **DOI placeholder**: Once uploaded to Zenodo/OSF, replace `10.5281/zenodo.25756842` in `README.md`, `CITATION.cff`, and `DATA_AVAILABILITY.md` with the minted DOI.

@@ -98,7 +98,7 @@ Or open any notebook in `notebooks/` directly in **Google Colab** (configure `BA
 
 ### 2. Run Analysis on Processed Results or Full Trajectories
 - To inspect or re-plot statistical summaries without downloading raw trajectories, use the 433 CSV files in [`results/analysis/`](results/analysis/) (documented in [`results/DATA_DICTIONARY.md`](results/DATA_DICTIONARY.md)).
-- To rerun trajectory-level calculations (RMSD, $R_g$, `lipyphilic` membrane thickness/area, local vs. bulk lipid remodeling, GROMOS clustering → `cg2all` backmapping → `HOLE2` pore radius, and PERMANOVA), download the curated trajectories from Zenodo (`10.5281/zenodo.XXXXXXX`) and run [`notebooks/04_analysis_and_statistics.ipynb`](notebooks/04_analysis_and_statistics.ipynb).
+- To rerun trajectory-level calculations (RMSD, $R_g$, `lipyphilic` membrane thickness/area, local vs. bulk lipid remodeling, GROMOS clustering → `cg2all` backmapping → `HOLE2` pore radius, and PERMANOVA), download the curated trajectories from Zenodo (`10.5281/zenodo.25756842`) and run [`notebooks/04_analysis_and_statistics.ipynb`](notebooks/04_analysis_and_statistics.ipynb).
 
 ### 3. Prepare the Zenodo Trajectory Deposit
 ```bash

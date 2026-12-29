@@ -20,4 +20,4 @@ This directory contains everything needed to deposit the raw GROMACS coarse-grai
    ./zenodo/prepare_zenodo_archive.sh /path/to/CNGC5_CG ./zenodo/archives
    ```
 3. Upload the five `.tar.gz` files plus `SHA256SUMS.txt` and `zenodo_manifest.csv` to a new Zenodo deposit using the metadata in `zenodo_metadata.json`.
-4. Reserve or publish the Zenodo DOI, then replace `10.5281/zenodo.XXXXXXX` in `README.md`, `CITATION.cff`, and `DATA_AVAILABILITY.md`.
+4. Reserve or publish the Zenodo DOI, then replace `10.5281/zenodo.25756842` in `README.md`, `CITATION.cff`, and `DATA_AVAILABILITY.md`.
