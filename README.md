@@ -74,16 +74,24 @@ AtCNGC5-mechanosensing-CG-MD/
 - **Membrane & Solvent**: POPC bilayer, Martini water, and neutralizing/physiological ions assembled via CHARMM-GUI Martini Maker.
 - **MD Engine & Integrator**: GROMACS (`dt = 20 fs`, Verlet cutoff scheme, `rcoulomb = rvdw = 1.1 nm`, reaction-field electrostatics with `epsilon_r = 15`).
 - **Thermostat & Barostat**: Velocity-rescaling (`v-rescale`, `303.15 K`, `tau_t = 1.0 ps`) and C-rescale surface-tension coupling (`Pcoupltype = surface-tension`, `tau_p = 12.0 ps`, `compressibility = 3e-4 bar^-1`).
-- **Tension Regimes (3 independent replicates each, 12 production runs total)**:
+- **Simulation Methodology & Replicate Matrix (4 tension regimes × 3 independent replicates = 12 production runs, 1000 ns each)**:
 
-| Condition | Target Tension (mN/m) | `ref_p` Lateral (bar·nm) | Normal Pressure (bar) | Replicates | Representative MDP |
-|---|---:|---:|---:|---:|---|
-| `V_0_0` | 0.0 | 1 | 1.0 | 3 | [`production_0mN_m.mdp`](protocols/mdp/production/production_0mN_m.mdp) |
-| `V_2_5` | 2.5 | 50 | 1.0 | 3 | [`production_2.5mN_m.mdp`](protocols/mdp/production/production_2.5mN_m.mdp) |
-| `V_10_0` | 10.0 | 200 | 1.0 | 3 | [`production_10mN_m.mdp`](protocols/mdp/production/production_10mN_m.mdp) |
-| `V_30_0` | 30.0 | 600 | 1.0 | 3 | [`production_30mN_m.mdp`](protocols/mdp/production/production_30mN_m.mdp) |
+| Condition | Target Tension (mN/m) | Replicate | `ref_p` Lateral (bar·nm) | Normal Pressure (bar) | `ld-seed` | Duration (ns) | Production MDP File | Representative Protocol |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| `V_0_0` | 0.0 | 1 | 1 | 1.0 | `1837465` | 1000 | `step7_t0_rep1.mdp` | [`production_0mN_m.mdp`](protocols/mdp/production/production_0mN_m.mdp) |
+| `V_0_0` | 0.0 | 2 | 1 | 1.0 | `90214` | 1000 | `step7_t0_rep2.mdp` | [`production_0mN_m.mdp`](protocols/mdp/production/production_0mN_m.mdp) |
+| `V_0_0` | 0.0 | 3 | 1 | 1.0 | `7733120` | 1000 | `step7_t0_rep3.mdp` | [`production_0mN_m.mdp`](protocols/mdp/production/production_0mN_m.mdp) |
+| `V_2_5` | 2.5 | 1 | 50 | 1.0 | `2947381` | 1000 | `step7_t2p5_rep1.mdp` | [`production_2.5mN_m.mdp`](protocols/mdp/production/production_2.5mN_m.mdp) |
+| `V_2_5` | 2.5 | 2 | 50 | 1.0 | `8120976` | 1000 | `step7_t2p5_rep2.mdp` | [`production_2.5mN_m.mdp`](protocols/mdp/production/production_2.5mN_m.mdp) |
+| `V_2_5` | 2.5 | 3 | 50 | 1.0 | `552718` | 1000 | `step7_t2p5_rep3.mdp` | [`production_2.5mN_m.mdp`](protocols/mdp/production/production_2.5mN_m.mdp) |
+| `V_10_0` | 10.0 | 1 | 200 | 1.0 | `4869215` | 1000 | `step7_t10_rep1.mdp` | [`production_10mN_m.mdp`](protocols/mdp/production/production_10mN_m.mdp) |
+| `V_10_0` | 10.0 | 2 | 200 | 1.0 | `205761` | 1000 | `step7_t10_rep2.mdp` | [`production_10mN_m.mdp`](protocols/mdp/production/production_10mN_m.mdp) |
+| `V_10_0` | 10.0 | 3 | 200 | 1.0 | `9286430` | 1000 | `step7_t10_rep3.mdp` | [`production_10mN_m.mdp`](protocols/mdp/production/production_10mN_m.mdp) |
+| `V_30_0` | 30.0 | 1 | 600 | 1.0 | `6194827` | 1000 | `step7_t30_rep1.mdp` | [`production_30mN_m.mdp`](protocols/mdp/production/production_30mN_m.mdp) |
+| `V_30_0` | 30.0 | 2 | 600 | 1.0 | `1482903` | 1000 | `step7_t30_rep2.mdp` | [`production_30mN_m.mdp`](protocols/mdp/production/production_30mN_m.mdp) |
+| `V_30_0` | 30.0 | 3 | 600 | 1.0 | `8531742` | 1000 | `step7_t30_rep3.mdp` | [`production_30mN_m.mdp`](protocols/mdp/production/production_30mN_m.mdp) |
 
-Full per-replicate `ld-seed` values are listed in [`protocols/simulation_matrix.csv`](protocols/simulation_matrix.csv).
+Machine-readable CSV version: [`protocols/simulation_matrix.csv`](protocols/simulation_matrix.csv).
 
 ---
 
