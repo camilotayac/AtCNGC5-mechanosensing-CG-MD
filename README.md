@@ -1,5 +1,6 @@
 # *At*CNGC5 Mechanosensing — Coarse-Grained Molecular Dynamics (Martini 2.2)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25756842.svg)](https://doi.org/10.5281/zenodo.25756842)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20Figures-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Force Field: Martini 2.2](https://img.shields.io/badge/Force%20Field-Martini%202.2-green.svg)](system_setup/gromacs/toppar/)
